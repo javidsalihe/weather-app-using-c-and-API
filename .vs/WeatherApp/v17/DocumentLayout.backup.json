@@ -1,0 +1,121 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\javidsalihe\\source\\repos\\WeatherApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{69935DF3-B7B9-456D-B4BF-EE74E2857AD5}|WeatherApp\\WeatherApp.csproj|c:\\users\\javidsalihe\\source\\repos\\weatherapp\\weatherapp\\viewmodell\\helpers\\weatherhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69935DF3-B7B9-456D-B4BF-EE74E2857AD5}|WeatherApp\\WeatherApp.csproj|solutionrelative:weatherapp\\viewmodell\\helpers\\weatherhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69935DF3-B7B9-456D-B4BF-EE74E2857AD5}|WeatherApp\\WeatherApp.csproj|c:\\users\\javidsalihe\\source\\repos\\weatherapp\\weatherapp\\viewmodell\\command\\searchcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69935DF3-B7B9-456D-B4BF-EE74E2857AD5}|WeatherApp\\WeatherApp.csproj|solutionrelative:weatherapp\\viewmodell\\command\\searchcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69935DF3-B7B9-456D-B4BF-EE74E2857AD5}|WeatherApp\\WeatherApp.csproj|c:\\users\\javidsalihe\\source\\repos\\weatherapp\\weatherapp\\view\\weatherwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{69935DF3-B7B9-456D-B4BF-EE74E2857AD5}|WeatherApp\\WeatherApp.csproj|solutionrelative:weatherapp\\view\\weatherwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69935DF3-B7B9-456D-B4BF-EE74E2857AD5}|WeatherApp\\WeatherApp.csproj|c:\\users\\javidsalihe\\source\\repos\\weatherapp\\weatherapp\\modell\\currentcondition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69935DF3-B7B9-456D-B4BF-EE74E2857AD5}|WeatherApp\\WeatherApp.csproj|solutionrelative:weatherapp\\modell\\currentcondition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69935DF3-B7B9-456D-B4BF-EE74E2857AD5}|WeatherApp\\WeatherApp.csproj|c:\\users\\javidsalihe\\source\\repos\\weatherapp\\weatherapp\\modell\\city.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69935DF3-B7B9-456D-B4BF-EE74E2857AD5}|WeatherApp\\WeatherApp.csproj|solutionrelative:weatherapp\\modell\\city.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69935DF3-B7B9-456D-B4BF-EE74E2857AD5}|WeatherApp\\WeatherApp.csproj|c:\\users\\javidsalihe\\source\\repos\\weatherapp\\weatherapp\\viewmodell\\weathervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69935DF3-B7B9-456D-B4BF-EE74E2857AD5}|WeatherApp\\WeatherApp.csproj|solutionrelative:weatherapp\\viewmodell\\weathervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WeatherHelper.cs",
+              "DocumentMoniker": "C:\\Users\\javidsalihe\\source\\repos\\WeatherApp\\WeatherApp\\ViewModell\\Helpers\\WeatherHelper.cs",
+              "RelativeDocumentMoniker": "WeatherApp\\ViewModell\\Helpers\\WeatherHelper.cs",
+              "ToolTip": "C:\\Users\\javidsalihe\\source\\repos\\WeatherApp\\WeatherApp\\ViewModell\\Helpers\\WeatherHelper.cs",
+              "RelativeToolTip": "WeatherApp\\ViewModell\\Helpers\\WeatherHelper.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAxwDYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T09:17:56.15Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "WeatherWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\javidsalihe\\source\\repos\\WeatherApp\\WeatherApp\\View\\WeatherWindow.xaml",
+              "RelativeDocumentMoniker": "WeatherApp\\View\\WeatherWindow.xaml",
+              "ToolTip": "C:\\Users\\javidsalihe\\source\\repos\\WeatherApp\\WeatherApp\\View\\WeatherWindow.xaml",
+              "RelativeToolTip": "WeatherApp\\View\\WeatherWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-17T09:17:09.56Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CurrentCondition.cs",
+              "DocumentMoniker": "C:\\Users\\javidsalihe\\source\\repos\\WeatherApp\\WeatherApp\\Modell\\CurrentCondition.cs",
+              "RelativeDocumentMoniker": "WeatherApp\\Modell\\CurrentCondition.cs",
+              "ToolTip": "C:\\Users\\javidsalihe\\source\\repos\\WeatherApp\\WeatherApp\\Modell\\CurrentCondition.cs",
+              "RelativeToolTip": "WeatherApp\\Modell\\CurrentCondition.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T12:12:05.38Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "City.cs",
+              "DocumentMoniker": "C:\\Users\\javidsalihe\\source\\repos\\WeatherApp\\WeatherApp\\Modell\\City.cs",
+              "RelativeDocumentMoniker": "WeatherApp\\Modell\\City.cs",
+              "ToolTip": "C:\\Users\\javidsalihe\\source\\repos\\WeatherApp\\WeatherApp\\Modell\\City.cs",
+              "RelativeToolTip": "WeatherApp\\Modell\\City.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T12:11:57.141Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SearchCommand.cs",
+              "DocumentMoniker": "C:\\Users\\javidsalihe\\source\\repos\\WeatherApp\\WeatherApp\\ViewModell\\command\\SearchCommand.cs",
+              "RelativeDocumentMoniker": "WeatherApp\\ViewModell\\command\\SearchCommand.cs",
+              "ToolTip": "C:\\Users\\javidsalihe\\source\\repos\\WeatherApp\\WeatherApp\\ViewModell\\command\\SearchCommand.cs",
+              "RelativeToolTip": "WeatherApp\\ViewModell\\command\\SearchCommand.cs",
+              "ViewState": "AgIAABwAAABgmZmZmZkywB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T08:31:40.953Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "WeatherVM.cs",
+              "DocumentMoniker": "C:\\Users\\javidsalihe\\source\\repos\\WeatherApp\\WeatherApp\\ViewModell\\WeatherVM.cs",
+              "RelativeDocumentMoniker": "WeatherApp\\ViewModell\\WeatherVM.cs",
+              "ToolTip": "C:\\Users\\javidsalihe\\source\\repos\\WeatherApp\\WeatherApp\\ViewModell\\WeatherVM.cs",
+              "RelativeToolTip": "WeatherApp\\ViewModell\\WeatherVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFsAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T13:50:45.133Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
